@@ -1,0 +1,110 @@
+transaction_id,account_id,transaction_amount,detection_rule,risk_category,reason
+T0012001,A00001,75000.0,R01,Low,"Amount Rs 75,000 is above Rs 50,000"
+T0012002,A00002,180000.0,R01,Medium,"Amount Rs 180,000 is above Rs 50,000"
+T0012003,A00003,750000.0,R01,High,"Amount Rs 750,000 is above Rs 50,000"
+T0012050,A00008,95000.0,R01,Low,"Amount Rs 95,000 is above Rs 50,000"
+T0012006,A00004,900.0,R02,Low,3 transactions within 10 minutes
+T0012007,A00004,900.0,R02,Low,4 transactions within 10 minutes
+T0012008,A00004,900.0,R02,Medium,5 transactions within 10 minutes
+T0012038,A00007,20000.0,R02,Low,3 transactions within 10 minutes
+T0012039,A00007,20000.0,R02,Low,4 transactions within 10 minutes
+T0004240,A00005,6876.17,R03,High,26 transactions on 2026-12-07
+T0012009,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012010,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012011,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012012,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012013,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012014,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012015,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012016,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012017,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012018,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012019,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012020,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012021,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012022,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012023,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012024,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012025,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012026,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012027,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012028,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012029,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012030,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012031,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012032,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012033,A00005,1200.0,R03,High,26 transactions on 2026-12-07
+T0012035,A00006,4000.0,R04,High,Delhi to Chennai (1756 km) in 30 minutes
+T0012039,A00007,20000.0,R05,High,Success after 3 failures in 5 minutes
+T0012040,A00021,5000.0,R06,High,Success transaction on blocked account
+T0012041,A00023,3000.0,R06,Medium,Failed transaction on inactive account
+T0000084,A00121,30007.75,R07,Medium,"Day's debits Rs 30,008 are 20.4x the earlier daily average"
+T0000293,A00225,10703.44,R07,Medium,"Day's debits Rs 32,898 are 9.4x the earlier daily average"
+T0000467,A00051,26154.16,R07,Medium,"Day's debits Rs 26,154 are 9.5x the earlier daily average"
+T0000527,A00025,4399.94,R07,Medium,"Day's debits Rs 25,612 are 8.0x the earlier daily average"
+T0000649,A00139,45000.0,R07,Medium,"Day's debits Rs 45,000 are 17.5x the earlier daily average"
+T0001125,A00149,10249.9,R07,Medium,"Day's debits Rs 27,803 are 7.9x the earlier daily average"
+T0001206,A00052,45000.0,R07,Medium,"Day's debits Rs 45,000 are 16.5x the earlier daily average"
+T0001364,A00261,25765.96,R07,Medium,"Day's debits Rs 25,766 are 9.6x the earlier daily average"
+T0001622,A00150,26338.21,R07,Medium,"Day's debits Rs 26,338 are 16.1x the earlier daily average"
+T0001679,A00203,20137.41,R07,Medium,"Day's debits Rs 26,640 are 8.3x the earlier daily average"
+T0001893,A00222,19872.99,R07,Medium,"Day's debits Rs 25,199 are 5.1x the earlier daily average"
+T0001986,A00222,5326.33,R07,Medium,"Day's debits Rs 25,199 are 5.1x the earlier daily average"
+T0002072,A00113,30614.2,R07,Medium,"Day's debits Rs 30,614 are 16.5x the earlier daily average"
+T0003108,A00176,29644.03,R07,Medium,"Day's debits Rs 29,644 are 8.6x the earlier daily average"
+T0003378,A00050,1863.29,R07,Medium,"Day's debits Rs 40,943 are 21.2x the earlier daily average"
+T0003611,A00019,33617.54,R07,Medium,"Day's debits Rs 33,618 are 8.0x the earlier daily average"
+T0004057,A00225,22194.13,R07,Medium,"Day's debits Rs 32,898 are 9.4x the earlier daily average"
+T0004571,A00062,25874.55,R07,Medium,"Day's debits Rs 25,875 are 9.8x the earlier daily average"
+T0005155,A00219,28683.27,R07,Medium,"Day's debits Rs 28,683 are 10.0x the earlier daily average"
+T0005411,A00226,25082.07,R07,Medium,"Day's debits Rs 25,082 are 10.9x the earlier daily average"
+T0006346,A00050,39079.38,R07,Medium,"Day's debits Rs 40,943 are 21.2x the earlier daily average"
+T0006395,A00149,918.74,R07,Medium,"Day's debits Rs 27,803 are 7.9x the earlier daily average"
+T0006428,A00103,29079.1,R07,Medium,"Day's debits Rs 29,079 are 9.5x the earlier daily average"
+T0006652,A00159,26575.63,R07,Medium,"Day's debits Rs 26,576 are 10.7x the earlier daily average"
+T0006982,A00170,27065.89,R07,Medium,"Day's debits Rs 27,066 are 11.7x the earlier daily average"
+T0007028,A00254,45000.0,R07,Medium,"Day's debits Rs 45,000 are 14.2x the earlier daily average"
+T0008043,A00025,21212.3,R07,Medium,"Day's debits Rs 25,612 are 8.0x the earlier daily average"
+T0008072,A00240,29300.71,R07,Medium,"Day's debits Rs 29,301 are 31.4x the earlier daily average"
+T0008440,A00149,16634.08,R07,Medium,"Day's debits Rs 27,803 are 7.9x the earlier daily average"
+T0008779,A00050,27449.04,R07,Medium,"Day's debits Rs 27,449 are 4.2x the earlier daily average"
+T0008804,A00008,45000.0,R07,Medium,"Day's debits Rs 45,000 are 11.2x the earlier daily average"
+T0008891,A00097,1026.54,R07,Medium,"Day's debits Rs 39,105 are 11.2x the earlier daily average"
+T0009175,A00092,42009.1,R07,Medium,"Day's debits Rs 42,009 are 24.1x the earlier daily average"
+T0009262,A00183,27331.58,R07,Medium,"Day's debits Rs 27,332 are 13.2x the earlier daily average"
+T0009277,A00203,3039.65,R07,Medium,"Day's debits Rs 26,640 are 8.3x the earlier daily average"
+T0009357,A00203,3462.86,R07,Medium,"Day's debits Rs 26,640 are 8.3x the earlier daily average"
+T0009416,A00194,45000.0,R07,Medium,"Day's debits Rs 45,000 are 8.2x the earlier daily average"
+T0009707,A00034,26011.9,R07,Medium,"Day's debits Rs 26,012 are 11.7x the earlier daily average"
+T0010473,A00097,38078.44,R07,Medium,"Day's debits Rs 39,105 are 11.2x the earlier daily average"
+T0011308,A00053,28335.16,R07,Medium,"Day's debits Rs 28,335 are 6.7x the earlier daily average"
+T0011587,A00232,25894.83,R07,Medium,"Day's debits Rs 25,895 are 6.5x the earlier daily average"
+T0012001,A00001,75000.0,R07,Medium,"Day's debits Rs 75,000 are 17.0x the earlier daily average"
+T0012002,A00002,180000.0,R07,High,"Day's debits Rs 180,000 are 53.9x the earlier daily average"
+T0012003,A00003,750000.0,R07,High,"Day's debits Rs 750,000 are 203.2x the earlier daily average"
+T0012009,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012010,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012011,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012012,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012013,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012014,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012015,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012016,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012017,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012018,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012019,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012020,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012021,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012022,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012023,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012024,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012025,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012026,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012027,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012028,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012029,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012030,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012031,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012032,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012033,A00005,1200.0,R07,Medium,"Day's debits Rs 30,000 are 8.4x the earlier daily average"
+T0012050,A00008,95000.0,R07,Medium,"Day's debits Rs 95,000 are 15.7x the earlier daily average"
