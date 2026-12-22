@@ -1,0 +1,9 @@
+branch_id,branch_name,city,state,branch_manager
+B01,Hyderabad Main,Hyderabad,Telangana,Manager 1
+B02,Kurnool Main,Kurnool,Andhra Pradesh,Manager 2
+B03,Vijayawada Main,Vijayawada,Andhra Pradesh,Manager 3
+B04,Bengaluru Main,Bengaluru,Karnataka,Manager 4
+B05,Chennai Main,Chennai,Tamil Nadu,Manager 5
+B06,Mumbai Main,Mumbai,Maharashtra,Manager 6
+B07,Delhi Main,Delhi,Delhi,Manager 7
+B08,Kolkata Main,Kolkata,West Bengal,Manager 8

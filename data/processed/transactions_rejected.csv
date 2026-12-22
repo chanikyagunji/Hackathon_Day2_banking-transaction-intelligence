@@ -1,0 +1,224 @@
+source_row,transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,record_class,issue
+59,T0000058,A00158,29/07/2026,12:57:41,Transfer,572.0,Card,Amazon,Kurnool,Success,Invalid,unknown transaction_type
+93,T0000092,A99999,01/10/2026,11:29:20 AM,Credit,2836.47,UPI,IRCTC,Delhi,Success,Invalid,account_id not in Account Master
+103,T0000102,A00214,11-09-2026,11:08:13,Debit,364.96,UPI,BigBazaar,Bengaluru,Success,Invalid,same transaction_id with different details (manual review)
+189,T0000188,A00084,31-02-2026,16:56:07,Credit,3457.82,ATM,Electricity Board,Vijayawada,Success,Invalid,unreadable date or time
+244,T0000243,A00039,31-02-2026,21:49:36,Debit,529.58,ATM,IRCTC,Vijayawada,Success,Invalid,unreadable date or time
+247,T0000246,A00268,16-09-2026,07:48:55 PM,Transfer,1357.82,ATM,Rent,Delhi,Success,Invalid,unknown transaction_type
+385,T0000384,,2026-09-16,08:25:06,Debit,2698.12,ATM,Flipkart,Hyderabad,Success,Incomplete,missing account_id
+481,T0000480,A00093,2026-12-11,14:36:06,Debit,abc,UPI,Medical Store,Bengaluru,Success,Invalid,amount is not a number
+488,T0000487,A00056,31-02-2026,15:19:56,Credit,1107.14,ATM,Medical Store,Vijayawada,Success,Invalid,unreadable date or time
+525,T0000524,A00134,27-08-2026,17:27:09,Debit,abc,UPI,Flipkart,Bengaluru,Success,Invalid,amount is not a number
+611,T0000610,A00058,2026-08-08,22:41:02,Debit,abc,IMPS,Salary,Chennai,Failed,Invalid,amount is not a number
+726,T0000725,A99999,2026-12-20,16:11:19,Debit,908.28,UPI,Flipkart,Mumbai,Success,Invalid,account_id not in Account Master
+730,T0000729,A00264,02-11-2026,22:06:21,Debit,abc,UPI,Zomato,Hyderabad,Pending,Invalid,amount is not a number
+757,T0000756,A00087,2026-10-12,08:35:02,Debit,abc,UPI,Zomato,Delhi,Success,Invalid,amount is not a number
+762,T0000761,A00157,15 Oct 2026,07:22:19,Debit,1628.17,ATM,Self,Hyderabad,Success,Invalid,same transaction_id with different details (manual review)
+766,T0000765,A00260,2026-10-13,09:23:44,Credit,0,NEFT,Flipkart,Kurnool,Success,Invalid,amount is zero
+792,T0000791,A00095,2026-08-26,17:09:36,Credit,6251.62,IMPS,Electricity Board,Kurnool,Success,Invalid,same transaction_id with different details (manual review)
+851,T0000850,A00257,2026-08-05,14:37:25,Transfer,1898.7,IMPS,Fuel Station,Chennai,Success,Invalid,unknown transaction_type
+894,T0000893,A00264,2026-10-08,14:49:56,Transfer,3375.14,IMPS,Electricity Board,Hyderabad,Success,Invalid,unknown transaction_type
+955,T0000954,A00051,06/10/2026,02:38:01 PM,Debit,7149.15,IMPS,Rent,Delhi,Success,Invalid,same transaction_id with different details (manual review)
+967,T0000966,A00194,2026-07-19,02:42:58 PM,Debit,,Card,Electricity Board,Hyderabad,Success,Incomplete,missing transaction_amount
+984,T0000983,A00194,2026-12-11,08:31:55,Credit,abc,Card,Amazon,Hyderabad,Success,Invalid,amount is not a number
+1283,T0001282,A00232,2026-08-11,08:07:52,Debit,0,UPI,IRCTC,Vijayawada,Success,Invalid,amount is zero
+1389,T0001388,A00089,29/11/2026,18:53:58,Credit,-999.0,UPI,Electricity Board,Mumbai,Success,Invalid,negative amount with no matching debit
+1572,T0001571,,2026-09-20,15:19:42,Debit,755.17,UPI,IRCTC,Chennai,Success,Incomplete,missing account_id
+1643,T0001642,A00003,31-02-2026,08:23:22,Debit,11511.3,UPI,IRCTC,Bengaluru,Success,Invalid,unreadable date or time
+1691,T0001690,A99999,19/12/2026,12:54:05,Debit,3445.16,IMPS,Salary,Kurnool,Success,Invalid,account_id not in Account Master
+1935,T0001934,A00034,2026-09-11,09:39:43,Credit,abc,NEFT,IRCTC,Kolkata,Success,Invalid,amount is not a number
+1965,T0001964,A00113,2026-10-01,14:06:46,Debit,0,Card,IRCTC,Mumbai,Success,Invalid,amount is zero
+1967,T0001966,A00079,2026-08-23,20:13:31,Debit,abc,UPI,Flipkart,Kurnool,Success,Invalid,amount is not a number
+2062,T0002061,A00042,2026-09-13,19:19:13,Debit,0,UPI,Zomato,Kurnool,Success,Invalid,amount is zero
+2092,T0002091,A00161,2026-10-27,11:05:57,Debit,0,NEFT,BigBazaar,Vijayawada,Success,Invalid,amount is zero
+2126,T0002125,A00143,2026-08-24,16:02:04,Debit,abc,ATM,Electricity Board,Bengaluru,Success,Invalid,amount is not a number
+2156,T0002155,A00027,2026-09-02,15:32:47,Debit,0,ATM,Self,Vijayawada,Success,Invalid,amount is zero
+2289,T0002288,A00185,2026-12-17,17:37:17,Debit,-999.0,Card,Electricity Board,Hyderabad,Pending,Invalid,negative amount with no matching debit
+2349,T0002348,A00279,15 Jul 2026,13:24:12,Debit,-999.0,ATM,Fuel Station,Kurnool,Success,Invalid,negative amount with no matching debit
+2466,T0002465,A00204,25/09/2026,10:14:24,Transfer,762.13,UPI,Swiggy,Hyderabad,Success,Invalid,unknown transaction_type
+2540,T0002539,A00032,2026-07-03,10:28:16,Transfer,3667.2,NEFT,Fuel Station,Vijayawada,Success,Invalid,unknown transaction_type
+2609,T0002608,A00238,2026-11-25,10:20:58,Debit,0,UPI,Rent,Mumbai,Success,Invalid,amount is zero
+2614,T0002613,A00198,2026-11-11,17:01:03,Transfer,154.51,UPI,BigBazaar,Mumbai,Success,Invalid,unknown transaction_type
+2710,T0002709,A00157,31-02-2026,16:01:44,Debit,1271.26,UPI,Self,Hyderabad,Success,Invalid,unreadable date or time
+2754,T0002753,A00167,2026-10-05,13:45:42,Debit,0,Card,Flipkart,Vijayawada,Success,Invalid,amount is zero
+2792,T0002791,A00010,2026-10-31,12:33:32,Debit,0,Card,IRCTC,Delhi,Success,Invalid,amount is zero
+2835,T0002834,A00199,03-08-2026,13:50:26,Transfer,6552.96,IMPS,Rent,Hyderabad,Success,Invalid,unknown transaction_type
+2884,T0002883,A00027,31-02-2026,09:24:09,Credit,5094.28,Card,Swiggy,Vijayawada,Success,Invalid,unreadable date or time
+3160,T0003159,A00019,2026-07-29,19:30:33,Debit,,NEFT,Zomato,Delhi,Success,Incomplete,missing transaction_amount
+3294,T0003293,A00097,02 Jul 2026,15:16:52,Debit,-999.0,UPI,Self,Chennai,Success,Invalid,negative amount with no matching debit
+3501,T0003500,A00200,2026-08-26,22:28:10,Credit,,Card,Electricity Board,Vijayawada,Success,Incomplete,missing transaction_amount
+3560,T0003559,A00128,10/12/2026,22:16:29,Transfer,2966.42,IMPS,Fuel Station,Mumbai,Success,Invalid,unknown transaction_type
+3575,T0003574,A00268,2026-12-10,11:01:32,Debit,2521.94,ATM,Electricity Board,Delhi,Success,Invalid,same transaction_id with different details (manual review)
+3622,T0003621,A00141,31-02-2026,07:08:02 PM,Credit,1170.12,NEFT,Fuel Station,Vijayawada,Success,Invalid,unreadable date or time
+3670,T0003669,A00029,10-11-2026,06:32:18 PM,Debit,2786.97,NEFT,Medical Store,Chennai,Success,Invalid,same transaction_id with different details (manual review)
+3680,T0003679,A00255,2026-07-14,16:36:40,Credit,,NEFT,Flipkart,Bengaluru,Failed,Incomplete,missing transaction_amount
+3753,T0003752,A00122,2026-08-26,11:30:41 AM,Debit,abc,UPI,Electricity Board,Hyderabad,Success,Invalid,amount is not a number
+3816,T0003815,A00147,2026-12-02,19:20:10,Debit,-999.0,NEFT,IRCTC,Kolkata,Success,Invalid,negative amount with no matching debit
+3842,T0003841,,2026-10-25,09:37:43,Debit,3461.21,NEFT,Fuel Station,Kolkata,Success,Incomplete,missing account_id
+3868,T0003867,A00017,21 Aug 2026,14:46:52,Credit,6298.99,ATM,Self,Hyderabad,Success,Invalid,same transaction_id with different details (manual review)
+3895,T0003894,A00205,2026-10-02,10:45:36 AM,Debit,0,ATM,Zomato,Kurnool,Success,Invalid,amount is zero
+3986,T0003985,,2026-09-30,11:54:35,Debit,2786.88,IMPS,Zomato,Bengaluru,Success,Incomplete,missing account_id
+4143,T0004142,A00169,2026-10-12,11:10:08,Credit,-999.0,ATM,Electricity Board,Kolkata,Failed,Invalid,negative amount with no matching debit
+4230,T0004229,,2026-10-07,14:05:13,Credit,2216.98,IMPS,IRCTC,Vijayawada,Success,Incomplete,missing account_id
+4307,T0004306,A00198,2026-09-07,14:44:28,Debit,3118.83,IMPS,Swiggy,Mumbai,Success,Invalid,same transaction_id with different details (manual review)
+4343,T0004342,A00068,08/09/2026,16:32:06,Debit,,Card,Flipkart,Delhi,Success,Incomplete,missing transaction_amount
+4521,T0004520,A00238,2026-11-24,10:42:51 AM,Debit,,Card,Salary,Mumbai,Success,Incomplete,missing transaction_amount
+4529,T0004528,A00130,2026-10-02,09:58:38 AM,Debit,,Card,BigBazaar,Kurnool,Success,Incomplete,missing transaction_amount
+4653,T0004652,A99999,16/07/2026,09:48:31 PM,Debit,647.28,UPI,Self,Chennai,Success,Invalid,account_id not in Account Master
+4670,T0004669,A00165,2026-12-15,08:49:21,Credit,,Card,Salary,Kurnool,Success,Incomplete,missing transaction_amount
+4695,T0004694,A00273,2026-11-01,12:57:08,Credit,0,IMPS,Zomato,Kolkata,Success,Invalid,amount is zero
+4797,T0004796,A99999,02-11-2026,14:31:46,Debit,2031.92,ATM,Medical Store,Mumbai,Success,Invalid,account_id not in Account Master
+4817,T0004816,A00100,2026-09-27,20:17:14,Transfer,4682.81,ATM,Amazon,Vijayawada,Success,Invalid,unknown transaction_type
+4872,T0004871,A00162,05/07/2026,13:56:40,Credit,-999.0,UPI,Fuel Station,Chennai,Success,Invalid,negative amount with no matching debit
+4958,T0004957,A00253,2026-08-29,20:40:05,Credit,,NEFT,IRCTC,Delhi,Success,Incomplete,missing transaction_amount
+5015,T0005014,A99999,2026-07-31,07:38:25 PM,Debit,1557.89,Card,Electricity Board,Chennai,Success,Invalid,account_id not in Account Master
+5045,T0005044,A00215,25-10-2026,09:44:32,Transfer,505.75,IMPS,Flipkart,Chennai,Success,Invalid,unknown transaction_type
+5070,T0005069,A00147,2026-09-13,19:19:47,Credit,1106.57,Card,Zomato,Kolkata,Success,Invalid,same transaction_id with different details (manual review)
+5091,T0005090,A00098,2026-08-08,01:59:56 PM,Transfer,11431.75,IMPS,Electricity Board,Kolkata,Success,Invalid,unknown transaction_type
+5242,T0005241,A00162,28 Nov 2026,12:51:05,Debit,,NEFT,Flipkart,Chennai,Success,Incomplete,missing transaction_amount
+5356,T0005355,A99999,26 Nov 2026,17:27:19,Credit,2216.42,NEFT,IRCTC,Hyderabad,Success,Invalid,account_id not in Account Master
+5388,T0005387,A00205,2026-10-26,09:02:14,Credit,abc,Card,BigBazaar,Kurnool,Success,Invalid,amount is not a number
+5446,T0005445,A00063,31-02-2026,12:22:46,Credit,162.86,IMPS,Flipkart,Delhi,Success,Invalid,unreadable date or time
+5533,T0005532,,2026-09-10,22:55:16,Credit,553.09,ATM,Salary,Bengaluru,Success,Incomplete,missing account_id
+5575,T0005574,A00212,31-02-2026,09:36:08,Debit,811.9,UPI,IRCTC,Kurnool,Success,Invalid,unreadable date or time
+5603,T0005602,A00269,2026-07-01,22:09:47,Credit,,NEFT,IRCTC,Chennai,Success,Incomplete,missing transaction_amount
+5679,T0005678,,14/12/2026,22:56:44,Debit,2584.35,NEFT,Flipkart,Chennai,Success,Incomplete,missing account_id
+5804,T0005803,A00129,2026-12-06,17:10:05,Debit,0,UPI,Zomato,Mumbai,Success,Invalid,amount is zero
+5837,T0005836,A99999,23 Sep 2026,10:38:31 PM,Debit,2428.41,UPI,Medical Store,Mumbai,Success,Invalid,account_id not in Account Master
+5842,T0005841,A00094,2026-08-22,15:46:18,Debit,14245.44,UPI,Electricity Board,Kurnool,Success,Invalid,same transaction_id with different details (manual review)
+6047,T0006046,A00116,2026-12-08,17:09:37,Credit,0,Card,BigBazaar,Bengaluru,Success,Invalid,amount is zero
+6139,T0006138,A00017,2026-12-18,12:55:52,Debit,-999.0,ATM,Fuel Station,Hyderabad,Success,Invalid,negative amount with no matching debit
+6244,T0006243,A00073,2026-08-30,08:15:07,Debit,,NEFT,BigBazaar,Kolkata,Success,Incomplete,missing transaction_amount
+6340,T0006339,A00117,06-12-2026,21:42:31,Debit,1043.48,ATM,Electricity Board,Hyderabad,Success,Invalid,same transaction_id with different details (manual review)
+6453,T0006452,A00218,2026-07-19,05:54:09 PM,Credit,-999.0,NEFT,Self,Kolkata,Success,Invalid,negative amount with no matching debit
+6485,T0006484,A00208,2026-10-24,10:31:19,Debit,-999.0,Card,Flipkart,Mumbai,Success,Invalid,negative amount with no matching debit
+6542,T0006541,A00020,2026-07-14,13:33:42,Credit,abc,NEFT,Electricity Board,Vijayawada,Success,Invalid,amount is not a number
+6573,T0006572,A00249,03 Dec 2026,19:48:43,Debit,689.79,IMPS,Rent,Kurnool,Failed,Invalid,same transaction_id with different details (manual review)
+6602,T0006601,A00206,31-02-2026,20:21:53,Debit,2110.84,UPI,Rent,Chennai,Success,Invalid,unreadable date or time
+6632,T0006631,A00191,2026-09-16,09:54:20,Debit,495.96,IMPS,Swiggy,Hyderabad,Success,Invalid,same transaction_id with different details (manual review)
+6665,T0006664,A00112,2026-07-20,07:49:49,Debit,abc,NEFT,Electricity Board,Mumbai,Success,Invalid,amount is not a number
+6693,T0006692,A00263,2026-07-13,19:51:31,Debit,8262.77,NEFT,BigBazaar,Delhi,Success,Invalid,same transaction_id with different details (manual review)
+6719,T0006718,A00223,2026-11-09,12:28:58 PM,Debit,0,ATM,Swiggy,Hyderabad,Success,Invalid,amount is zero
+6751,T0006750,A00104,2026-11-12,21:52:04,Debit,-999.0,ATM,Amazon,Delhi,Failed,Invalid,negative amount with no matching debit
+6767,T0006766,A00052,2026-12-20,01:18:18 PM,Debit,0,Card,Fuel Station,Delhi,Success,Invalid,amount is zero
+6775,T0006774,A00137,06/11/2026,20:55:46,Credit,1334.83,IMPS,Flipkart,Kurnool,Success,Invalid,same transaction_id with different details (manual review)
+6841,T0006840,A00117,2026-10-29,09:34:17 PM,Debit,abc,UPI,Flipkart,Hyderabad,Success,Invalid,amount is not a number
+6848,T0006847,A00170,2026-10-09,21:08:47,Credit,abc,ATM,Self,Kurnool,Failed,Invalid,amount is not a number
+6999,T0006998,A99999,26/09/2026,21:04:22,Debit,310.81,UPI,Self,Bengaluru,Success,Invalid,account_id not in Account Master
+7102,T0007101,A00182,31-02-2026,07:21:08 AM,Debit,1454.45,Card,Salary,Kurnool,Success,Invalid,unreadable date or time
+7204,T0007203,A99999,02/12/2026,12:11:07,Debit,2213.56,NEFT,BigBazaar,Bengaluru,Success,Invalid,account_id not in Account Master
+7219,T0007218,A00218,07 Oct 2026,22:05:05,Credit,,NEFT,Medical Store,Kolkata,Success,Incomplete,missing transaction_amount
+7463,T0007462,A00048,31-02-2026,19:01:53,Debit,15543.34,Card,Rent,Kolkata,Success,Invalid,unreadable date or time
+7508,T0007507,,27-11-2026,07:40:55,Credit,9178.29,ATM,IRCTC,Vijayawada,Success,Incomplete,missing account_id
+7611,T0007610,A00135,17 Sep 2026,15:50:46,Debit,abc,ATM,Salary,Chennai,Success,Invalid,amount is not a number
+7628,T0007627,A00276,2026-09-04,06:46:22 PM,Debit,abc,Card,BigBazaar,Delhi,Success,Invalid,amount is not a number
+7632,T0007631,A00150,27-11-2026,08:15:03,Debit,0,NEFT,BigBazaar,Vijayawada,Success,Invalid,amount is zero
+7798,T0007797,A99999,2026-11-01,22:42:34,Credit,3463.79,UPI,Zomato,Kolkata,Pending,Invalid,account_id not in Account Master
+7803,T0007802,A00143,31-02-2026,16:56:18,Debit,5692.26,Card,BigBazaar,Bengaluru,Success,Invalid,unreadable date or time
+8008,T0008007,A00134,2026-08-12,07:59:29 PM,Debit,-999.0,UPI,BigBazaar,Bengaluru,Success,Invalid,negative amount with no matching debit
+8052,T0008051,A00080,2026-11-09,06:37:55 PM,Transfer,1083.46,Card,BigBazaar,Chennai,Success,Invalid,unknown transaction_type
+8131,T0008130,A99999,2026-08-03,14:41:31,Debit,3593.83,NEFT,Self,Kurnool,Success,Invalid,account_id not in Account Master
+8244,T0008243,A00272,12/07/2026,22:57:16,Debit,-999.0,Card,Medical Store,Vijayawada,Success,Invalid,negative amount with no matching debit
+8256,T0008255,A00076,2026-08-14,11:56:44,Transfer,6468.46,UPI,Fuel Station,Delhi,Success,Invalid,unknown transaction_type
+8292,T0008291,A00056,31/07/2026,17:12:57,Credit,abc,NEFT,Zomato,Vijayawada,Success,Invalid,amount is not a number
+8304,T0008303,A00087,02/09/2026,12:14:57,Credit,,ATM,Salary,Delhi,Success,Incomplete,missing transaction_amount
+8503,T0008502,,12 Jul 2026,21:53:50,Debit,13459.03,IMPS,Self,Kolkata,Success,Incomplete,missing account_id
+8514,T0008513,A00142,31-02-2026,07:54:52,Credit,847.26,IMPS,Amazon,Mumbai,Success,Invalid,unreadable date or time
+8769,T0008768,A00160,2026-09-22,13:03:39,Credit,abc,Card,Electricity Board,Kolkata,Success,Invalid,amount is not a number
+8800,T0008799,,2026-07-07,07:32:02,Debit,411.6,IMPS,Electricity Board,Kurnool,Success,Incomplete,missing account_id
+8983,T0008982,A00084,2026-07-31,14:25:11,Debit,-999.0,UPI,BigBazaar,Vijayawada,Success,Invalid,negative amount with no matching debit
+9006,T0009005,,01/10/2026,15:22:37,Debit,1236.52,UPI,Amazon,Mumbai,Success,Incomplete,missing account_id
+9047,T0009046,,2026-11-10,09:13:19,Debit,4668.51,UPI,Swiggy,Chennai,Success,Incomplete,missing account_id
+9130,T0009129,A00078,2026-07-20,02:54:58 PM,Transfer,1414.41,IMPS,BigBazaar,Bengaluru,Pending,Invalid,unknown transaction_type
+9143,T0009142,A00111,2026-07-27,11:39:30,Debit,-999.0,ATM,Zomato,Kurnool,Failed,Invalid,negative amount with no matching debit
+9197,T0009196,A00033,31-02-2026,12:30:35 PM,Credit,5368.41,ATM,Amazon,Bengaluru,Success,Invalid,unreadable date or time
+9227,T0009226,A99999,19/07/2026,16:11:08,Credit,5215.1,ATM,Amazon,Vijayawada,Success,Invalid,account_id not in Account Master
+9253,T0009252,,20 Aug 2026,16:15:29,Credit,87.07,UPI,Fuel Station,Delhi,Success,Incomplete,missing account_id
+9276,T0009275,A00199,22 Aug 2026,21:42:54,Credit,-999.0,ATM,Self,Hyderabad,Success,Invalid,negative amount with no matching debit
+9361,T0009360,A00074,2026-09-23,07:23:22,Debit,0,ATM,Fuel Station,Hyderabad,Success,Invalid,amount is zero
+9366,T0009365,A00100,14 Dec 2026,09:49:24 PM,Debit,-999.0,IMPS,Zomato,Vijayawada,Success,Invalid,negative amount with no matching debit
+9454,T0009453,A00016,2026-08-03,21:17:57,Debit,,ATM,Amazon,Bengaluru,Success,Incomplete,missing transaction_amount
+9479,T0009478,A00151,11-07-2026,13:29:59,Credit,,IMPS,BigBazaar,Vijayawada,Success,Incomplete,missing transaction_amount
+9565,T0009564,A00071,2026-09-08,20:24:23,Debit,0,UPI,Amazon,Kolkata,Success,Invalid,amount is zero
+9659,T0009658,A00267,2026-11-20,10:09:10,Credit,,Card,Amazon,Hyderabad,Success,Incomplete,missing transaction_amount
+9769,T0009768,A00215,31-02-2026,15:04:56,Debit,462.16,NEFT,Salary,Chennai,Success,Invalid,unreadable date or time
+9919,T0009918,A00010,14-07-2026,07:06:02,Transfer,1454.79,IMPS,Fuel Station,Delhi,Success,Invalid,unknown transaction_type
+9921,T0009920,A00028,2026-11-27,14:44:19,Debit,2616.32,IMPS,Flipkart,Bengaluru,Success,Invalid,same transaction_id with different details (manual review)
+9932,T0009931,,2026-08-30,10:44:02,Debit,8159.68,Card,Medical Store,Chennai,Success,Incomplete,missing account_id
+10014,T0010013,A00187,2026-09-25,21:52:52,Debit,337.41,ATM,IRCTC,Bengaluru,Success,Invalid,same transaction_id with different details (manual review)
+10087,T0010086,,2026-07-09,21:45:41,Debit,281.78,Card,BigBazaar,Delhi,Success,Incomplete,missing account_id
+10106,T0010105,A00012,2026-11-14,19:23:20,Transfer,478.66,ATM,Amazon,Kurnool,Success,Invalid,unknown transaction_type
+10146,T0010145,A00255,2026-10-25,10:19:36,Credit,,ATM,Amazon,Bengaluru,Success,Incomplete,missing transaction_amount
+10280,T0010279,A00108,2026-07-12,12:15:13,Credit,-999.0,IMPS,Electricity Board,Mumbai,Success,Invalid,negative amount with no matching debit
+10313,T0010312,,2026-07-15,21:20:59,Debit,313.49,ATM,Zomato,Vijayawada,Success,Incomplete,missing account_id
+10325,T0010324,A99999,13/08/2026,01:28:47 PM,Debit,4814.33,NEFT,Rent,Mumbai,Success,Invalid,account_id not in Account Master
+10361,T0010360,A00044,2026-09-07,21:40:50,Transfer,1354.12,IMPS,IRCTC,Hyderabad,Failed,Invalid,unknown transaction_type
+10412,T0010411,A00107,2026-11-07,11:12:16,Credit,1094.79,Card,Flipkart,Delhi,Success,Invalid,same transaction_id with different details (manual review)
+10537,T0010536,A00111,2026-07-28,14:46:28,Debit,,ATM,Amazon,Kurnool,Success,Incomplete,missing transaction_amount
+10607,T0010606,A00232,2026-12-01,13:01:17,Credit,980.31,NEFT,Self,Vijayawada,Success,Invalid,same transaction_id with different details (manual review)
+10659,T0010658,A99999,20 Jul 2026,10:57:52,Credit,1287.11,ATM,Medical Store,Kurnool,Success,Invalid,account_id not in Account Master
+10682,T0010681,A99999,2026-10-15,17:19:45,Debit,706.54,UPI,Self,Kolkata,Success,Invalid,account_id not in Account Master
+10740,T0010739,A00195,2026-11-30,13:27:25,Debit,-999.0,IMPS,IRCTC,Kolkata,Pending,Invalid,negative amount with no matching debit
+10753,T0010752,A00104,2026-11-04,14:42:18,Transfer,24043.71,Card,Zomato,Delhi,Success,Invalid,unknown transaction_type
+10805,T0010804,A00160,2026-11-22,12:23:54,Debit,abc,NEFT,Flipkart,Kolkata,Success,Invalid,amount is not a number
+10821,T0010820,A99999,07 Sep 2026,13:54:07,Credit,790.5,Card,Fuel Station,Mumbai,Success,Invalid,account_id not in Account Master
+10823,T0010822,A00241,31-02-2026,16:34:22,Debit,2990.45,IMPS,BigBazaar,Kolkata,Success,Invalid,unreadable date or time
+10910,T0010909,A00016,18-10-2026,17:57:37,Credit,,NEFT,Flipkart,Bengaluru,Success,Incomplete,missing transaction_amount
+10980,T0010979,,2026-11-11,18:24:24,Debit,1974.66,IMPS,Salary,Hyderabad,Failed,Incomplete,missing account_id
+11023,T0011022,,2026-10-16,19:44:11,Debit,361.96,Card,Zomato,Hyderabad,Success,Incomplete,missing account_id
+11338,T0011337,A00151,2026-09-16,11:46:36,Debit,0,IMPS,Medical Store,Vijayawada,Success,Invalid,amount is zero
+11454,T0011453,A00009,2026-09-19,19:08:31,Transfer,4153.1,NEFT,Swiggy,Chennai,Success,Invalid,unknown transaction_type
+11461,T0011460,A00256,14 Jul 2026,09:40:32,Debit,-999.0,UPI,Self,Vijayawada,Success,Invalid,negative amount with no matching debit
+11486,T0011485,A00173,2026-08-31,10:40:27,Debit,0,UPI,Electricity Board,Kolkata,Success,Invalid,amount is zero
+11505,T0011504,A00033,31-02-2026,09:24:24,Debit,2456.46,NEFT,Electricity Board,Bengaluru,Success,Invalid,unreadable date or time
+11529,T0011528,A99999,03-08-2026,22:40:07,Debit,3158.83,UPI,Electricity Board,Kolkata,Success,Invalid,account_id not in Account Master
+11532,T0011531,A99999,17-09-2026,04:57:14 PM,Credit,335.08,UPI,Swiggy,Delhi,Success,Invalid,account_id not in Account Master
+11714,T0011713,A00172,31-02-2026,11:53:07,Debit,1811.39,ATM,Electricity Board,Chennai,Success,Invalid,unreadable date or time
+11747,T0011746,,2026-09-18,08:21:33,Debit,7221.06,Card,Electricity Board,Kolkata,Success,Incomplete,missing account_id
+11875,T0011874,A00103,2026-10-08,08:16:06,Credit,3468.05,ATM,Amazon,Bengaluru,Success,Invalid,same transaction_id with different details (manual review)
+11889,T0011888,A99999,2026-09-07,11:48:17,Credit,4198.33,IMPS,Fuel Station,Delhi,Success,Invalid,account_id not in Account Master
+11899,T0011898,,2026-11-29,07:08:39 AM,Credit,257.3,UPI,Salary,Kurnool,Success,Incomplete,missing account_id
+11976,T0011975,A00180,31-02-2026,08:44:47 AM,Debit,1266.96,NEFT,Electricity Board,Hyderabad,Success,Invalid,unreadable date or time
+12054,T0006040,A00198,2026-08-20,09:12:18,Debit,3787.38,IMPS,Flipkart,Mumbai,Success,Duplicate,exact duplicate of an earlier row
+12055,T0010284,A00227,2026-11-01,21:30:06,Debit,2256.05,IMPS,Zomato,Vijayawada,Success,Duplicate,exact duplicate of an earlier row
+12056,T0004970,A00135,2026-08-17,08:07:08,Credit,111.7,UPI,Salary,Chennai,Success,Duplicate,exact duplicate of an earlier row
+12057,T0008628,A00143,2026-11-23,16:53:29,Credit,3868.89,UPI,Self,Bengaluru,Success,Duplicate,exact duplicate of an earlier row
+12058,T0003502,A00125,2026-10-08,16:08:06,Credit,3137.14,Card,Medical Store,Delhi,Success,Duplicate,exact duplicate of an earlier row
+12059,T0011267,A00193,2026-12-05,12:15:43,Debit,5001.7,UPI,BigBazaar,Hyderabad,Success,Duplicate,exact duplicate of an earlier row
+12060,T0011323,A00233,2026-09-11,07:36:51,Debit,1540.04,Card,Zomato,Bengaluru,Success,Duplicate,exact duplicate of an earlier row
+12061,T0006781,A00037,2026-10-19,15:05:01,Credit,1032.92,IMPS,Zomato,Bengaluru,Failed,Duplicate,exact duplicate of an earlier row
+12062,T0010464,A00170,2026-09-26,21:16:17,Debit,961.75,ATM,BigBazaar,Kurnool,Success,Duplicate,exact duplicate of an earlier row
+12063,T0010155,A00133,2026-07-10,20:24:41,Debit,11907.82,UPI,Rent,Kolkata,Success,Duplicate,exact duplicate of an earlier row
+12064,T0003610,A00047,2026-07-28,11:44:02 AM,Credit,600.98,IMPS,Amazon,Delhi,Success,Duplicate,exact duplicate of an earlier row
+12065,T0007845,A00129,24/08/2026,11:39:12,Debit,1897.85,UPI,Flipkart,Mumbai,Success,Duplicate,exact duplicate of an earlier row
+12066,T0007336,A00053,2026-11-15,17:47:04,Debit,617.47,ATM,Amazon,Delhi,Success,Duplicate,exact duplicate of an earlier row
+12067,T0009677,A00275,17 Jul 2026,12:45:35,Debit,573.38,UPI,Flipkart,Delhi,Success,Duplicate,exact duplicate of an earlier row
+12068,T0011699,A00019,21 Oct 2026,07:36:38,Credit,564.17,Card,Flipkart,Delhi,Success,Duplicate,exact duplicate of an earlier row
+12069,T0011681,A00135,20-09-2026,22:24:20,Debit,1557.68,IMPS,Medical Store,Chennai,Success,Duplicate,exact duplicate of an earlier row
+12070,T0010159,A00197,2026-12-19,21:19:31,Debit,2126.79,ATM,Electricity Board,Vijayawada,Success,Duplicate,exact duplicate of an earlier row
+12071,T0007758,A00040,08-10-2026,22:25:17,Debit,13207.17,ATM,Flipkart,Chennai,Success,Duplicate,exact duplicate of an earlier row
+12072,T0010206,A00009,19-08-2026,17:16:37,Debit,2565.75,UPI,IRCTC,Chennai,Success,Duplicate,exact duplicate of an earlier row
+12073,T0006338,A00115,01 Aug 2026,18:54:05,Credit,6506.92,UPI,Self,Chennai,Failed,Duplicate,exact duplicate of an earlier row
+12074,T0006040,A00198,2026-08-20,09:12:18,Debit,3787.38,IMPS,Flipkart,Mumbai,Success,Duplicate,exact duplicate of an earlier row
+12075,T0010284,A00227,2026-11-01,21:30:06,Debit,2256.05,IMPS,Zomato,Vijayawada,Success,Duplicate,exact duplicate of an earlier row
+12076,T0004970,A00135,2026-08-17,08:07:08,Credit,111.7,UPI,Salary,Chennai,Success,Duplicate,exact duplicate of an earlier row
+12077,T0000761,A00157,15 Oct 2026,07:22:19,Debit,1234.0,ATM,Self,Hyderabad,Success,Invalid,same transaction_id with different details (manual review)
+12078,T0006339,A00117,06-12-2026,21:42:31,Debit,1234.0,ATM,Electricity Board,Hyderabad,Success,Invalid,same transaction_id with different details (manual review)
+12079,T0000954,A00051,06/10/2026,02:38:01 PM,Debit,1234.0,IMPS,Rent,Delhi,Success,Invalid,same transaction_id with different details (manual review)
+12080,T0003669,A00029,10-11-2026,06:32:18 PM,Debit,1234.0,NEFT,Medical Store,Chennai,Success,Invalid,same transaction_id with different details (manual review)
+12081,T0005841,A00094,2026-08-22,15:46:18,Debit,1234.0,UPI,Electricity Board,Kurnool,Success,Invalid,same transaction_id with different details (manual review)
+12082,T0000791,A00095,2026-08-26,17:09:36,Credit,1234.0,IMPS,Electricity Board,Kurnool,Success,Invalid,same transaction_id with different details (manual review)
+12083,T0005069,A00147,2026-09-13,19:19:47,Credit,1234.0,Card,Zomato,Kolkata,Success,Invalid,same transaction_id with different details (manual review)
+12084,T0010013,A00187,2026-09-25,21:52:52,Debit,1234.0,ATM,IRCTC,Bengaluru,Success,Invalid,same transaction_id with different details (manual review)
+12085,T0006631,A00191,2026-09-16,09:54:20,Debit,1234.0,IMPS,Swiggy,Hyderabad,Success,Invalid,same transaction_id with different details (manual review)
+12086,T0009920,A00028,2026-11-27,14:44:19,Debit,1234.0,IMPS,Flipkart,Bengaluru,Success,Invalid,same transaction_id with different details (manual review)
+12087,T0004306,A00198,2026-09-07,14:44:28,Debit,1234.0,IMPS,Swiggy,Mumbai,Success,Invalid,same transaction_id with different details (manual review)
+12088,T0010606,A00232,2026-12-01,13:01:17,Credit,1234.0,NEFT,Self,Vijayawada,Success,Invalid,same transaction_id with different details (manual review)
+12089,T0006692,A00263,2026-07-13,19:51:31,Debit,1234.0,NEFT,BigBazaar,Delhi,Success,Invalid,same transaction_id with different details (manual review)
+12090,T0006774,A00137,06/11/2026,20:55:46,Credit,1234.0,IMPS,Flipkart,Kurnool,Success,Invalid,same transaction_id with different details (manual review)
+12091,T0003574,A00268,2026-12-10,11:01:32,Debit,1234.0,ATM,Electricity Board,Delhi,Success,Invalid,same transaction_id with different details (manual review)
+12092,T0006572,A00249,03 Dec 2026,19:48:43,Debit,1234.0,IMPS,Rent,Kurnool,Failed,Invalid,same transaction_id with different details (manual review)
+12093,T0011874,A00103,2026-10-08,08:16:06,Credit,1234.0,ATM,Amazon,Bengaluru,Success,Invalid,same transaction_id with different details (manual review)
+12094,T0000102,A00214,11-09-2026,11:08:13,Debit,1234.0,UPI,BigBazaar,Bengaluru,Success,Invalid,same transaction_id with different details (manual review)
+12095,T0003867,A00017,21 Aug 2026,14:46:52,Credit,1234.0,ATM,Self,Hyderabad,Success,Invalid,same transaction_id with different details (manual review)
+12096,T0010411,A00107,2026-11-07,11:12:16,Credit,1234.0,Card,Flipkart,Delhi,Success,Invalid,same transaction_id with different details (manual review)

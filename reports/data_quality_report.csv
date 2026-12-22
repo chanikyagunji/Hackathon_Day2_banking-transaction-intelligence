@@ -1,0 +1,20 @@
+dataset,issue,records
+customers,duplicate customer_id removed (first kept),2
+accounts,duplicate account_id removed (first kept),0
+branches,duplicate branch_id removed (first kept),0
+accounts,unknown account_status (treated as Inactive),0
+accounts,inconsistent branch_name standardised,10
+accounts,branch_name not in Branch Master,0
+accounts,"missing or unknown customer reference (kept, customer left blank)",2
+transactions,same transaction_id with different details (manual review),40
+transactions,exact duplicate of an earlier row,23
+transactions,unknown transaction_type,20
+transactions,account_id not in Account Master,20
+transactions,unreadable date or time,20
+transactions,missing account_id,20
+transactions,amount is not a number,20
+transactions,amount is zero,20
+transactions,missing transaction_amount,20
+transactions,negative amount with no matching debit,20
+transactions,negative amount accepted as reversal,1
+customers,city without coordinates,0

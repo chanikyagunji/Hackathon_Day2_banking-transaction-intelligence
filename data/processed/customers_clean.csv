@@ -1,0 +1,201 @@
+customer_id,customer_name,email,phone_number,city,state,registration_date
+C0001,Sample Customer 1,customer1@example.com,9000000001,Hyderabad,Telangana,2023-03-06
+C0002,Sample Customer 2,customer2@example.com,9000000002,Mumbai,Maharashtra,2021-10-20
+C0003,Sample Customer 3,customer3@example.com,9000000003,Bengaluru,Karnataka,2023-07-11
+C0004,Sample Customer 4,customer4@example.com,9000000004,Hyderabad,Telangana,2022-11-12
+C0005,Sample Customer 5,customer5@example.com,9000000005,Kurnool,Andhra Pradesh,2020-05-21
+C0006,Sample Customer 6,customer6@example.com,9000000006,Chennai,Tamil Nadu,2024-01-03
+C0007,Sample Customer 7,customer7@example.com,9000000007,Mumbai,Maharashtra,2023-02-15
+C0008,Sample Customer 8,customer8@example.com,9000000008,Mumbai,Maharashtra,2023-03-25
+C0009,Sample Customer 9,customer9@example.com,9000000009,Chennai,Tamil Nadu,2020-07-11
+C0010,Sample Customer 10,customer10@example.com,9000000010,Delhi,Delhi,2021-11-06
+C0011,Sample Customer 11,customer11@example.com,9000000011,Chennai,Tamil Nadu,2021-07-10
+C0012,Sample Customer 12,customer12@example.com,9000000012,Kurnool,Andhra Pradesh,2023-10-22
+C0013,Sample Customer 13,customer13@example.com,9000000013,Delhi,Delhi,2022-08-23
+C0014,Sample Customer 14,customer14@example.com,9000000014,Bengaluru,Karnataka,2023-05-19
+C0015,Sample Customer 15,customer15@example.com,9000000015,Chennai,Tamil Nadu,2021-10-27
+C0016,Sample Customer 16,customer16@example.com,9000000016,Bengaluru,Karnataka,2020-12-06
+C0017,Sample Customer 17,customer17@example.com,9000000017,Hyderabad,Telangana,2022-04-11
+C0018,Sample Customer 18,customer18@example.com,9000000018,Kolkata,West Bengal,2020-04-05
+C0019,Sample Customer 19,customer19@example.com,9000000019,Delhi,Delhi,2023-05-26
+C0020,Sample Customer 20,customer20@example.com,9000000020,Vijayawada,Andhra Pradesh,2022-08-05
+C0021,Sample Customer 21,customer21@example.com,9000000021,Kurnool,Andhra Pradesh,2023-02-11
+C0022,Sample Customer 22,customer22@example.com,9000000022,Mumbai,Maharashtra,2021-06-15
+C0023,Sample Customer 23,customer23@example.com,9000000023,Hyderabad,Telangana,2023-12-27
+C0024,Sample Customer 24,customer24@example.com,9000000024,Bengaluru,Karnataka,2023-09-01
+C0025,Sample Customer 25,customer25@example.com,9000000025,Mumbai,Maharashtra,2023-03-13
+C0026,Sample Customer 26,customer26@example.com,9000000026,Delhi,Delhi,2020-10-18
+C0027,Sample Customer 27,customer27@example.com,9000000027,Vijayawada,Andhra Pradesh,2021-12-01
+C0028,Sample Customer 28,customer28@example.com,9000000028,Bengaluru,Karnataka,2020-03-06
+C0029,Sample Customer 29,customer29@example.com,9000000029,Chennai,Tamil Nadu,2020-08-19
+C0030,Sample Customer 30,customer30@example.com,9000000030,Mumbai,Maharashtra,2022-10-21
+C0031,Sample Customer 31,customer31@example.com,9000000031,Kolkata,West Bengal,2023-01-22
+C0032,Sample Customer 32,customer32@example.com,9000000032,Vijayawada,Andhra Pradesh,2023-12-22
+C0033,Sample Customer 33,customer33@example.com,9000000033,Bengaluru,Karnataka,2021-05-03
+C0034,Sample Customer 34,customer34@example.com,9000000034,Kolkata,West Bengal,2021-07-09
+C0035,Sample Customer 35,customer35@example.com,9000000035,Hyderabad,Telangana,2021-12-05
+C0036,Sample Customer 36,customer36@example.com,9000000036,Delhi,Delhi,2020-10-11
+C0037,Sample Customer 37,customer37@example.com,9000000037,Bengaluru,Karnataka,2020-07-13
+C0038,Sample Customer 38,customer38@example.com,9000000038,Mumbai,Maharashtra,2021-12-14
+C0039,Sample Customer 39,customer39@example.com,9000000039,Vijayawada,Andhra Pradesh,2020-12-06
+C0040,Sample Customer 40,customer40@example.com,9000000040,Chennai,Tamil Nadu,2022-10-01
+C0041,Sample Customer 41,customer41@example.com,9000000041,Kolkata,West Bengal,2021-10-17
+C0042,Sample Customer 42,customer42@example.com,9000000042,Kurnool,Andhra Pradesh,2023-06-03
+C0043,Sample Customer 43,customer43@example.com,9000000043,Mumbai,Maharashtra,2022-11-16
+C0044,Sample Customer 44,customer44@example.com,9000000044,Hyderabad,Telangana,2021-04-13
+C0045,Sample Customer 45,customer45@example.com,9000000045,Delhi,Delhi,2023-06-02
+C0046,Sample Customer 46,customer46@example.com,9000000046,Bengaluru,Karnataka,2023-04-22
+C0047,Sample Customer 47,customer47@example.com,9000000047,Delhi,Delhi,2021-08-04
+C0048,Sample Customer 48,customer48@example.com,9000000048,Kolkata,West Bengal,2021-03-08
+C0049,Sample Customer 49,customer49@example.com,9000000049,Kurnool,Andhra Pradesh,2022-10-20
+C0050,Sample Customer 50,customer50@example.com,9000000050,Mumbai,Maharashtra,2020-07-28
+C0051,Sample Customer 51,customer51@example.com,9000000051,Delhi,Delhi,2020-10-26
+C0052,Sample Customer 52,customer52@example.com,9000000052,Delhi,Delhi,2020-01-12
+C0053,Sample Customer 53,customer53@example.com,9000000053,Delhi,Delhi,2023-03-26
+C0054,Sample Customer 54,customer54@example.com,9000000054,Delhi,Delhi,2022-09-24
+C0055,Sample Customer 55,customer55@example.com,9000000055,Bengaluru,Karnataka,2022-11-23
+C0056,Sample Customer 56,customer56@example.com,9000000056,Vijayawada,Andhra Pradesh,2023-03-17
+C0057,Sample Customer 57,customer57@example.com,9000000057,Chennai,Tamil Nadu,2021-11-19
+C0058,Sample Customer 58,customer58@example.com,9000000058,Chennai,Tamil Nadu,2022-05-03
+C0059,Sample Customer 59,customer59@example.com,9000000059,Hyderabad,Telangana,2020-07-28
+C0060,Sample Customer 60,customer60@example.com,9000000060,Kurnool,Andhra Pradesh,2020-06-20
+C0061,Sample Customer 61,customer61@example.com,9000000061,Bengaluru,Karnataka,2022-09-29
+C0062,Sample Customer 62,customer62@example.com,9000000062,Mumbai,Maharashtra,2021-12-07
+C0063,Sample Customer 63,customer63@example.com,9000000063,Delhi,Delhi,2022-04-27
+C0064,Sample Customer 64,customer64@example.com,9000000064,Hyderabad,Telangana,2023-02-21
+C0065,Sample Customer 65,customer65@example.com,9000000065,Chennai,Tamil Nadu,2022-08-10
+C0066,Sample Customer 66,customer66@example.com,9000000066,Chennai,Tamil Nadu,2022-04-10
+C0067,Sample Customer 67,customer67@example.com,9000000067,Hyderabad,Telangana,2022-04-18
+C0068,Sample Customer 68,customer68@example.com,9000000068,Delhi,Delhi,2021-03-31
+C0069,Sample Customer 69,customer69@example.com,9000000069,Chennai,Tamil Nadu,2020-02-16
+C0070,Sample Customer 70,customer70@example.com,9000000070,Vijayawada,Andhra Pradesh,2021-10-17
+C0071,Sample Customer 71,customer71@example.com,9000000071,Kolkata,West Bengal,2020-11-17
+C0072,Sample Customer 72,customer72@example.com,9000000072,Vijayawada,Andhra Pradesh,2021-09-04
+C0073,Sample Customer 73,customer73@example.com,9000000073,Kolkata,West Bengal,2023-07-04
+C0074,Sample Customer 74,customer74@example.com,9000000074,Hyderabad,Telangana,2020-12-16
+C0075,Sample Customer 75,customer75@example.com,9000000075,Delhi,Delhi,2020-03-28
+C0076,Sample Customer 76,customer76@example.com,9000000076,Delhi,Delhi,2021-02-26
+C0077,Sample Customer 77,customer77@example.com,9000000077,Kolkata,West Bengal,2021-03-16
+C0078,Sample Customer 78,customer78@example.com,9000000078,Bengaluru,Karnataka,2022-09-19
+C0079,Sample Customer 79,customer79@example.com,9000000079,Kurnool,Andhra Pradesh,2022-04-15
+C0080,Sample Customer 80,customer80@example.com,9000000080,Chennai,Tamil Nadu,2023-03-21
+C0081,Sample Customer 81,customer81@example.com,9000000081,Kolkata,West Bengal,2022-09-23
+C0082,Sample Customer 82,customer82@example.com,9000000082,Bengaluru,Karnataka,2021-09-01
+C0083,Sample Customer 83,customer83@example.com,9000000083,Bengaluru,Karnataka,2023-05-06
+C0084,Sample Customer 84,customer84@example.com,9000000084,Vijayawada,Andhra Pradesh,2020-09-07
+C0085,Sample Customer 85,customer85@example.com,9000000085,Vijayawada,Andhra Pradesh,2020-02-04
+C0086,Sample Customer 86,customer86@example.com,9000000086,Hyderabad,Telangana,2020-05-15
+C0087,Sample Customer 87,customer87@example.com,9000000087,Delhi,Delhi,2022-12-19
+C0088,Sample Customer 88,customer88@example.com,9000000088,Mumbai,Maharashtra,2021-11-23
+C0089,Sample Customer 89,customer89@example.com,9000000089,Mumbai,Maharashtra,2020-08-29
+C0090,Sample Customer 90,customer90@example.com,9000000090,Kolkata,West Bengal,2022-01-21
+C0091,Sample Customer 91,customer91@example.com,9000000091,Kolkata,West Bengal,2020-08-16
+C0092,Sample Customer 92,customer92@example.com,9000000092,Bengaluru,Karnataka,2022-11-10
+C0093,Sample Customer 93,customer93@example.com,9000000093,Bengaluru,Karnataka,2021-10-31
+C0094,Sample Customer 94,customer94@example.com,9000000094,Kurnool,Andhra Pradesh,2021-07-25
+C0095,Sample Customer 95,customer95@example.com,9000000095,Kurnool,Andhra Pradesh,2021-03-28
+C0096,Sample Customer 96,customer96@example.com,9000000096,Mumbai,Maharashtra,2022-08-03
+C0097,Sample Customer 97,customer97@example.com,9000000097,Chennai,Tamil Nadu,2021-06-26
+C0098,Sample Customer 98,customer98@example.com,9000000098,Kolkata,West Bengal,2020-05-11
+C0099,Sample Customer 99,customer99@example.com,9000000099,Vijayawada,Andhra Pradesh,2020-06-26
+C0100,Sample Customer 100,customer100@example.com,9000000100,Vijayawada,Andhra Pradesh,2023-12-13
+C0101,Sample Customer 101,customer101@example.com,9000000101,Vijayawada,Andhra Pradesh,2023-09-24
+C0102,Sample Customer 102,customer102@example.com,9000000102,Bengaluru,Karnataka,2022-11-15
+C0103,Sample Customer 103,customer103@example.com,9000000103,Bengaluru,Karnataka,2021-02-02
+C0104,Sample Customer 104,customer104@example.com,9000000104,Delhi,Delhi,2023-12-24
+C0105,Sample Customer 105,customer105@example.com,9000000105,Vijayawada,Andhra Pradesh,2023-03-14
+C0106,Sample Customer 106,customer106@example.com,9000000106,Vijayawada,Andhra Pradesh,2022-12-11
+C0107,Sample Customer 107,customer107@example.com,9000000107,Delhi,Delhi,2021-11-05
+C0108,Sample Customer 108,customer108@example.com,9000000108,Mumbai,Maharashtra,2021-02-12
+C0109,Sample Customer 109,customer109@example.com,9000000109,Hyderabad,Telangana,2020-05-24
+C0110,Sample Customer 110,customer110@example.com,9000000110,Bengaluru,Karnataka,2023-09-15
+C0111,Sample Customer 111,customer111@example.com,9000000111,Kurnool,Andhra Pradesh,2021-11-14
+C0112,Sample Customer 112,customer112@example.com,9000000112,Mumbai,Maharashtra,2020-10-30
+C0113,Sample Customer 113,customer113@example.com,9000000113,Mumbai,Maharashtra,2021-04-03
+C0114,Sample Customer 114,customer114@example.com,9000000114,Delhi,Delhi,2022-05-18
+C0115,Sample Customer 115,customer115@example.com,9000000115,Chennai,Tamil Nadu,2020-09-22
+C0116,Sample Customer 116,customer116@example.com,9000000116,Bengaluru,Karnataka,2023-07-08
+C0117,Sample Customer 117,customer117@example.com,9000000117,Hyderabad,Telangana,2023-02-11
+C0118,Sample Customer 118,customer118@example.com,9000000118,Bengaluru,Karnataka,2022-12-15
+C0119,Sample Customer 119,customer119@example.com,9000000119,Mumbai,Maharashtra,2021-10-10
+C0120,Sample Customer 120,customer120@example.com,9000000120,Vijayawada,Andhra Pradesh,2022-07-29
+C0121,Sample Customer 121,customer121@example.com,9000000121,Kurnool,Andhra Pradesh,2022-05-26
+C0122,Sample Customer 122,customer122@example.com,9000000122,Hyderabad,Telangana,2022-09-01
+C0123,Sample Customer 123,customer123@example.com,9000000123,Mumbai,Maharashtra,2020-05-06
+C0124,Sample Customer 124,customer124@example.com,9000000124,Delhi,Delhi,2021-09-15
+C0125,Sample Customer 125,customer125@example.com,9000000125,Delhi,Delhi,2020-03-03
+C0126,Sample Customer 126,customer126@example.com,9000000126,Kurnool,Andhra Pradesh,2022-01-10
+C0127,Sample Customer 127,customer127@example.com,9000000127,Kurnool,Andhra Pradesh,2021-05-09
+C0128,Sample Customer 128,customer128@example.com,9000000128,Mumbai,Maharashtra,2020-08-04
+C0129,Sample Customer 129,customer129@example.com,9000000129,Mumbai,Maharashtra,2020-06-04
+C0130,Sample Customer 130,customer130@example.com,9000000130,Kurnool,Andhra Pradesh,2022-05-31
+C0131,Sample Customer 131,customer131@example.com,9000000131,Delhi,Delhi,2020-09-12
+C0132,Sample Customer 132,customer132@example.com,9000000132,Vijayawada,Andhra Pradesh,2023-10-19
+C0133,Sample Customer 133,customer133@example.com,9000000133,Kolkata,West Bengal,2022-05-21
+C0134,Sample Customer 134,customer134@example.com,9000000134,Bengaluru,Karnataka,2021-06-04
+C0135,Sample Customer 135,customer135@example.com,9000000135,Chennai,Tamil Nadu,2022-06-05
+C0136,Sample Customer 136,customer136@example.com,9000000136,Vijayawada,Andhra Pradesh,2020-02-04
+C0137,Sample Customer 137,customer137@example.com,9000000137,Kurnool,Andhra Pradesh,2023-12-08
+C0138,Sample Customer 138,customer138@example.com,9000000138,Bengaluru,Karnataka,2021-12-24
+C0139,Sample Customer 139,customer139@example.com,9000000139,Bengaluru,Karnataka,2023-03-20
+C0140,Sample Customer 140,customer140@example.com,9000000140,Hyderabad,Telangana,2020-05-04
+C0141,Sample Customer 141,customer141@example.com,9000000141,Vijayawada,Andhra Pradesh,2021-12-30
+C0142,Sample Customer 142,customer142@example.com,9000000142,Mumbai,Maharashtra,2022-01-06
+C0143,Sample Customer 143,customer143@example.com,9000000143,Bengaluru,Karnataka,2023-11-07
+C0144,Sample Customer 144,customer144@example.com,9000000144,Kurnool,Andhra Pradesh,2022-05-07
+C0145,Sample Customer 145,customer145@example.com,9000000145,Chennai,Tamil Nadu,2021-12-11
+C0146,Sample Customer 146,customer146@example.com,9000000146,Delhi,Delhi,2021-02-04
+C0147,Sample Customer 147,customer147@example.com,9000000147,Kolkata,West Bengal,2021-05-12
+C0148,Sample Customer 148,customer148@example.com,9000000148,Chennai,Tamil Nadu,2022-02-20
+C0149,Sample Customer 149,customer149@example.com,9000000149,Delhi,Delhi,2021-10-20
+C0150,Sample Customer 150,customer150@example.com,9000000150,Vijayawada,Andhra Pradesh,2020-02-02
+C0151,Sample Customer 151,customer151@example.com,9000000151,Vijayawada,Andhra Pradesh,2023-05-24
+C0152,Sample Customer 152,customer152@example.com,9000000152,Hyderabad,Telangana,2023-09-06
+C0153,Sample Customer 153,customer153@example.com,9000000153,Chennai,Tamil Nadu,2020-07-29
+C0154,Sample Customer 154,customer154@example.com,9000000154,Vijayawada,Andhra Pradesh,2022-04-11
+C0155,Sample Customer 155,customer155@example.com,9000000155,Vijayawada,Andhra Pradesh,2020-06-11
+C0156,Sample Customer 156,customer156@example.com,9000000156,Mumbai,Maharashtra,2022-10-05
+C0157,Sample Customer 157,customer157@example.com,9000000157,Hyderabad,Telangana,2021-02-25
+C0158,Sample Customer 158,customer158@example.com,9000000158,Kurnool,Andhra Pradesh,2022-09-16
+C0159,Sample Customer 159,customer159@example.com,9000000159,Mumbai,Maharashtra,2022-12-26
+C0160,Sample Customer 160,customer160@example.com,9000000160,Kolkata,West Bengal,2023-02-26
+C0161,Sample Customer 161,customer161@example.com,9000000161,Vijayawada,Andhra Pradesh,2020-06-10
+C0162,Sample Customer 162,customer162@example.com,9000000162,Chennai,Tamil Nadu,2023-10-06
+C0163,Sample Customer 163,customer163@example.com,9000000163,Kolkata,West Bengal,2020-12-11
+C0164,Sample Customer 164,customer164@example.com,9000000164,Kurnool,Andhra Pradesh,2020-02-26
+C0165,Sample Customer 165,customer165@example.com,9000000165,Kurnool,Andhra Pradesh,2022-04-12
+C0166,Sample Customer 166,customer166@example.com,9000000166,Chennai,Tamil Nadu,2021-07-10
+C0167,Sample Customer 167,customer167@example.com,9000000167,Vijayawada,Andhra Pradesh,2023-05-29
+C0168,Sample Customer 168,customer168@example.com,9000000168,Bengaluru,Karnataka,2023-04-27
+C0169,Sample Customer 169,customer169@example.com,9000000169,Kolkata,West Bengal,2021-04-20
+C0170,Sample Customer 170,customer170@example.com,9000000170,Kurnool,Andhra Pradesh,2023-11-30
+C0171,Sample Customer 171,customer171@example.com,9000000171,Mumbai,Maharashtra,2021-03-12
+C0172,Sample Customer 172,customer172@example.com,9000000172,Chennai,Tamil Nadu,2022-02-11
+C0173,Sample Customer 173,customer173@example.com,9000000173,Kolkata,West Bengal,2021-01-18
+C0174,Sample Customer 174,customer174@example.com,9000000174,Kolkata,West Bengal,2023-11-05
+C0175,Sample Customer 175,customer175@example.com,9000000175,Kurnool,Andhra Pradesh,2020-09-03
+C0176,Sample Customer 176,customer176@example.com,9000000176,Chennai,Tamil Nadu,2020-03-08
+C0177,Sample Customer 177,customer177@example.com,9000000177,Vijayawada,Andhra Pradesh,2021-10-14
+C0178,Sample Customer 178,customer178@example.com,9000000178,Kolkata,West Bengal,2024-01-28
+C0179,Sample Customer 179,customer179@example.com,9000000179,Kurnool,Andhra Pradesh,2023-08-30
+C0180,Sample Customer 180,customer180@example.com,9000000180,Hyderabad,Telangana,2023-01-27
+C0181,Sample Customer 181,customer181@example.com,9000000181,Delhi,Delhi,2023-08-29
+C0182,Sample Customer 182,customer182@example.com,9000000182,Kurnool,Andhra Pradesh,2023-09-02
+C0183,Sample Customer 183,customer183@example.com,9000000183,Hyderabad,Telangana,2022-02-17
+C0184,Sample Customer 184,customer184@example.com,9000000184,Bengaluru,Karnataka,2021-04-18
+C0185,Sample Customer 185,customer185@example.com,9000000185,Hyderabad,Telangana,2023-03-04
+C0186,Sample Customer 186,customer186@example.com,9000000186,Vijayawada,Andhra Pradesh,2022-09-19
+C0187,Sample Customer 187,customer187@example.com,9000000187,Bengaluru,Karnataka,2021-07-14
+C0188,Sample Customer 188,customer188@example.com,9000000188,Kolkata,West Bengal,2020-05-21
+C0189,Sample Customer 189,customer189@example.com,9000000189,Mumbai,Maharashtra,2023-01-25
+C0190,Sample Customer 190,customer190@example.com,9000000190,Bengaluru,Karnataka,2021-01-28
+C0191,Sample Customer 191,customer191@example.com,9000000191,Hyderabad,Telangana,2023-11-06
+C0192,Sample Customer 192,customer192@example.com,9000000192,Kolkata,West Bengal,2020-12-27
+C0193,Sample Customer 193,customer193@example.com,9000000193,Hyderabad,Telangana,2020-07-03
+C0194,Sample Customer 194,customer194@example.com,9000000194,Hyderabad,Telangana,2023-05-31
+C0195,Sample Customer 195,customer195@example.com,9000000195,Kolkata,West Bengal,2020-08-17
+C0196,Sample Customer 196,customer196@example.com,9000000196,Mumbai,Maharashtra,2020-09-25
+C0197,Sample Customer 197,customer197@example.com,9000000197,Vijayawada,Andhra Pradesh,2022-06-18
+C0198,Sample Customer 198,customer198@example.com,9000000198,Mumbai,Maharashtra,2023-08-04
+C0199,Sample Customer 199,customer199@example.com,9000000199,Hyderabad,Telangana,2020-10-21
+C0200,Sample Customer 200,customer200@example.com,9000000200,Vijayawada,Andhra Pradesh,2021-04-10
