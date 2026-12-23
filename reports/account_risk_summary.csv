@@ -1,0 +1,41 @@
+account_id,flagged_transactions,High,Medium,Low,rules,account_risk,priority_score
+A00005,26,26,0,0,"R03, R07",High,260
+A00007,2,1,0,1,"R02, R05",High,11
+A00002,1,1,0,0,"R01, R07",High,10
+A00003,1,1,0,0,"R01, R07",High,10
+A00006,1,1,0,0,R04,High,10
+A00021,1,1,0,0,R06,High,10
+A00050,3,0,3,0,R07,Medium,9
+A00149,3,0,3,0,R07,Medium,9
+A00203,3,0,3,0,R07,Medium,9
+A00008,2,0,2,0,"R01, R07",Medium,6
+A00025,2,0,2,0,R07,Medium,6
+A00097,2,0,2,0,R07,Medium,6
+A00222,2,0,2,0,R07,Medium,6
+A00225,2,0,2,0,R07,Medium,6
+A00004,3,0,1,2,R02,Medium,5
+A00001,1,0,1,0,"R01, R07",Medium,3
+A00019,1,0,1,0,R07,Medium,3
+A00023,1,0,1,0,R06,Medium,3
+A00034,1,0,1,0,R07,Medium,3
+A00051,1,0,1,0,R07,Medium,3
+A00052,1,0,1,0,R07,Medium,3
+A00053,1,0,1,0,R07,Medium,3
+A00062,1,0,1,0,R07,Medium,3
+A00092,1,0,1,0,R07,Medium,3
+A00103,1,0,1,0,R07,Medium,3
+A00113,1,0,1,0,R07,Medium,3
+A00121,1,0,1,0,R07,Medium,3
+A00139,1,0,1,0,R07,Medium,3
+A00150,1,0,1,0,R07,Medium,3
+A00159,1,0,1,0,R07,Medium,3
+A00170,1,0,1,0,R07,Medium,3
+A00176,1,0,1,0,R07,Medium,3
+A00183,1,0,1,0,R07,Medium,3
+A00194,1,0,1,0,R07,Medium,3
+A00219,1,0,1,0,R07,Medium,3
+A00226,1,0,1,0,R07,Medium,3
+A00232,1,0,1,0,R07,Medium,3
+A00240,1,0,1,0,R07,Medium,3
+A00254,1,0,1,0,R07,Medium,3
+A00261,1,0,1,0,R07,Medium,3
